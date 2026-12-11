@@ -1,11 +1,6 @@
-Windows PowerShell
-Copyright (C) Microsoft Corporation. All rights reserved.
-
-Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
-
 PS C:\Windows\System32>
 PS C:\Windows\System32> # ============================================
-PS C:\Windows\System32> # HAMPer IMAGE PROCESSOR
+PS C:\Windows\System32> # HAMPER IMAGE PROCESSOR
 PS C:\Windows\System32> # OUTPUT: 1122 x 768 PNG TRANSPARENT
 PS C:\Windows\System32> # ============================================
 PS C:\Windows\System32>
@@ -274,78 +269,8 @@ PS C:\Windows\System32> foreach ($File in $Files) {
 [OK] 09678750 (1).png
 [OK] 09678750 (2).png
 [OK] 09678767.png
-[OK] 09678774.png
-[OK] 09678798.png
-[OK] 09678804.png
-[OK] 09678811.png
-[OK] 09678828.png
-[OK] 09678835.png
-[OK] 09678859.png
-[OK] 09678880 (1).png
-[OK] 09678880 (2).png
-[OK] 09678897.png
-[OK] 10193976.png
-[OK] 10193990.png
-[OK] 10987452 (1).png
-[OK] 10987452 (2).png
-[OK] 10987469 (1).png
-[OK] 10987469 (2).png
-[OK] 10987506 (1).png
-[OK] 10987506 (2).png
-[OK] 10987520 (1).png
-[OK] 10987520 (2).png
-[OK] 10987544.png
-[OK] 10987551 (1).png
-[OK] 10987551 (2).png
-[OK] 10987568.png
-[OK] 10987575 (1).png
-[OK] 10987575 (2).png
-[OK] 10987582.png
-[OK] 10987599.png
-[OK] 11025610 (1).png
-[OK] 11025610 (2).png
-[OK] 11731962 (1).png
-[OK] 11731962 (2).png
-[OK] 11731979 (1).png
-[OK] 11731979 (2).png
-[OK] 11731986 (1).png
-[OK] 11731986 (2).png
-[OK] 11731993 (1).png
-[OK] 11731993 (2).png
-[OK] 11732006 (1).png
-[OK] 11732006 (2).jpg
-[OK] 11732013 (1).png
-[OK] 11732013 (2).jpg
-[OK] 11732020 (1).png
-[OK] 11732020 (2).png
-[OK] 11732037 (1).png
-[OK] 11732037 (2).png
-[OK] 11732044.png
-[OK] 11732051 (1).png
-[OK] 11732051 (2).png
-[OK] 11732068 (1).png
-[OK] 11732068 (2).png
-[OK] 11732075 (1).png
-[OK] 11732075 (2).png
-[OK] 11732082 (1).png
-[OK] 11732082 (2).png
-[OK] 11732099 (1).jpg
-[OK] 11732099 (2).png
-[OK] 11732105.png
-[OK] 11732112 (1).png
-[OK] 11732112 (2).png
-[OK] 11736769.png
-[OK] 11775720 (1).png
-[OK] 11775720 (2).png
-[OK] 11775737 (1).png
-[OK] 11775737 (2).png
-[OK] 11775751 (1).png
-[OK] 11775751 (2).png
-[OK] 11775768.png
-[OK] 11775775 (1).png
-[OK] 11775775 (2).png
-[OK] 11775782.png
-PS C:\Windows\System32>
+>>
+>> PS C:\Windows\System32>
 PS C:\Windows\System32> Write-Host ""
 
 PS C:\Windows\System32> Write-Host "========== KET QUA ==========" -ForegroundColor Cyan
